@@ -1,0 +1,2056 @@
+{
+  "Anub'arak": {
+    "role": "Tank",
+    "stronger": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Arthas": {
+    "role": "Tank",
+    "stronger": [
+      "Battlefield of Eternity"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror"
+    ]
+  },
+  "Blaze": {
+    "role": "Tank",
+    "stronger": [
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Dragon Shire"
+    ]
+  },
+  "Cho": {
+    "role": "Tank",
+    "stronger": [
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Warhead Junction"
+    ]
+  },
+  "Diablo": {
+    "role": "Tank",
+    "stronger": [
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Dragon Shire",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ]
+  },
+  "E.T.C.": {
+    "role": "Tank",
+    "stronger": [
+      "Battlefield of Eternity"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ]
+  },
+  "Garrosh": {
+    "role": "Tank",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Hanamura Temple",
+      "Warhead Junction"
+    ]
+  },
+  "Johanna": {
+    "role": "Tank",
+    "stronger": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Hanamura Temple"
+    ]
+  },
+  "Mal'Ganis": {
+    "role": "Tank",
+    "stronger": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Tomb of the Spider Queen",
+      "Warhead Junction"
+    ]
+  },
+  "Mei": {
+    "role": "Tank",
+    "stronger": [
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Hanamura Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ]
+  },
+  "Muradin": {
+    "role": "Tank",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Hanamura Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Stitches": {
+    "role": "Tank",
+    "stronger": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Sky Temple",
+      "Warhead Junction"
+    ]
+  },
+  "Tyrael": {
+    "role": "Tank",
+    "stronger": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Tomb of the Spider Queen",
+      "Towers of Doom"
+    ],
+    "weaker": [
+      "Hanamura Temple",
+      "Volskaya Foundry"
+    ]
+  },
+  "Artanis": {
+    "role": "Bruiser",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom"
+    ]
+  },
+  "Chen": {
+    "role": "Bruiser",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple",
+      "Sky Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Towers of Doom",
+      "Warhead Junction"
+    ]
+  },
+  "Deathwing": {
+    "role": "Bruiser",
+    "stronger": [
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Sky Temple"
+    ]
+  },
+  "Dehaka": {
+    "role": "Bruiser",
+    "stronger": [
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Hanamura Temple",
+      "Volskaya Foundry"
+    ]
+  },
+  "D.Va": {
+    "role": "Bruiser",
+    "stronger": [
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Hanamura Temple"
+    ]
+  },
+  "Gazlowe": {
+    "role": "Bruiser",
+    "stronger": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Hanamura Temple",
+      "Towers of Doom"
+    ]
+  },
+  "Hogger": {
+    "role": "Bruiser",
+    "stronger": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Warhead Junction",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Hanamura Temple"
+    ]
+  },
+  "Imperius": {
+    "role": "Bruiser",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Garden of Terror",
+      "Sky Temple",
+      "Towers of Doom"
+    ]
+  },
+  "Leoric": {
+    "role": "Bruiser",
+    "stronger": [
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Sky Temple",
+      "Warhead Junction"
+    ]
+  },
+  "Malthael": {
+    "role": "Bruiser",
+    "stronger": [
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Hanamura Temple"
+    ]
+  },
+  "Ragnaros": {
+    "role": "Bruiser",
+    "stronger": [
+      "Blackheart's Bay",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Towers of Doom"
+    ]
+  },
+  "Rexxar": {
+    "role": "Bruiser",
+    "stronger": [
+      "Braxis Holdout",
+      "Dragon Shire"
+    ],
+    "average": [
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ]
+  },
+  "Sonya": {
+    "role": "Bruiser",
+    "stronger": [
+      "Blackheart's Bay",
+      "Garden of Terror",
+      "Infernal Shrines"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Hanamura Temple",
+      "Towers of Doom"
+    ]
+  },
+  "Thrall": {
+    "role": "Bruiser",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Garden of Terror",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Varian": {
+    "role": "Bruiser",
+    "stronger": [
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Infernal Shrines",
+      "Sky Temple"
+    ]
+  },
+  "Xul": {
+    "role": "Bruiser",
+    "stronger": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Dragon Shire",
+      "Towers of Doom",
+      "Warhead Junction",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ]
+  },
+  "Yrel": {
+    "role": "Bruiser",
+    "stronger": [
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Warhead Junction",
+      "Hanamura Temple"
+    ],
+    "weaker": []
+  },
+  "Azmodan": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Braxis Holdout"
+    ]
+  },
+  "Cassia": {
+    "role": "Ranged Assassin",
+    "stronger": [],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Chromie": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Falstad": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Fenix": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Gall": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Warhead Junction"
+    ]
+  },
+  "Genji": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction",
+      "Alterac Pass"
+    ],
+    "weaker": [
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Greymane": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Gul'dan": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry",
+      "Alterac Pass"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Towers of Doom",
+      "Warhead Junction",
+      "Hanamura Temple"
+    ],
+    "weaker": []
+  },
+  "Hanzo": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Warhead Junction"
+    ]
+  },
+  "Jaina": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Junkrat": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Hanamura Temple"
+    ],
+    "weaker": []
+  },
+  "Kael'thas": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Hanamura Temple"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Warhead Junction"
+    ]
+  },
+  "Kel'Thuzad": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Alterac Pass",
+      "Warhead Junction"
+    ]
+  },
+  "Li-Ming": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Infernal Shrines"
+    ],
+    "average": [
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay"
+    ]
+  },
+  "Lunara": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Battlefield of Eternity"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Alterac Pass"
+    ],
+    "weaker": [
+      "Warhead Junction"
+    ]
+  },
+  "Mephisto": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Infernal Shrines",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom"
+    ],
+    "weaker": [
+      "Warhead Junction"
+    ]
+  },
+  "Nazeebo": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Dragon Shire",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Sky Temple"
+    ]
+  },
+  "Nova": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom"
+    ]
+  },
+  "Orphea": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Hanamura Temple"
+    ]
+  },
+  "Probius": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Warhead Junction",
+      "Hanamura Temple"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay"
+    ]
+  },
+  "Raynor": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Sgt. Hammer": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Infernal Shrines"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen",
+      "Warhead Junction"
+    ]
+  },
+  "Sylvanas": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Hanamura Temple",
+      "Sky Temple"
+    ]
+  },
+  "Tassadar": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Sky Temple",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Hanamura Temple"
+    ]
+  },
+  "Tracer": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Garden of Terror",
+      "Hanamura Temple"
+    ],
+    "weaker": [
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Tychus": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Cursed Hollow",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Sky Temple",
+      "Warhead Junction"
+    ]
+  },
+  "Valla": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Zagara": {
+    "role": "Ranged Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Hanamura Temple"
+    ]
+  },
+  "Zul'jin": {
+    "role": "Ranged Assassin",
+    "stronger": [],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Warhead Junction",
+      "Hanamura Temple",
+      "Volskaya Foundry",
+      "Alterac Pass"
+    ],
+    "weaker": []
+  },
+  "Alarak": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Infernal Shrines",
+      "Sky Temple"
+    ]
+  },
+  "Illidan": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ]
+  },
+  "Kerrigan": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Towers of Doom",
+      "Hanamura Temple"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Warhead Junction"
+    ]
+  },
+  "Maiev": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Hanamura Temple",
+      "Warhead Junction"
+    ]
+  },
+  "Murky": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Dragon Shire",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Sky Temple",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Qhira": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Samuro": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Sky Temple",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Cursed Hollow",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "The Butcher": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Warhead Junction",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Infernal Shrines",
+      "Hanamura Temple"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout"
+    ]
+  },
+  "Valeera": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Sky Temple",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Hanamura Temple",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Zeratul": {
+    "role": "Melee Assassin",
+    "stronger": [
+      "Cursed Hollow",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Alexstrasza": {
+    "role": "Healer",
+    "stronger": [
+      "Infernal Shrines"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ]
+  },
+  "Ana": {
+    "role": "Healer",
+    "stronger": [
+      "Hanamura Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Warhead Junction"
+    ]
+  },
+  "Anduin": {
+    "role": "Healer",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Braxis Holdout"
+    ]
+  },
+  "Auriel": {
+    "role": "Healer",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Warhead Junction"
+    ]
+  },
+  "Brightwing": {
+    "role": "Healer",
+    "stronger": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Sky Temple",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Deckard": {
+    "role": "Healer",
+    "stronger": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Warhead Junction"
+    ]
+  },
+  "Kharazim": {
+    "role": "Healer",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Sky Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Li Li": {
+    "role": "Healer",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Sky Temple"
+    ]
+  },
+  "Lt. Morales": {
+    "role": "Healer",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Alterac Pass",
+      "Garden of Terror",
+      "Tomb of the Spider Queen"
+    ]
+  },
+  "Lúcio": {
+    "role": "Healer",
+    "stronger": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Malfurion": {
+    "role": "Healer",
+    "stronger": [
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Sky Temple"
+    ]
+  },
+  "Rehgar": {
+    "role": "Healer",
+    "stronger": [
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Warhead Junction"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Towers of Doom"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ]
+  },
+  "Stukov": {
+    "role": "Healer",
+    "stronger": [
+      "Braxis Holdout",
+      "Cursed Hollow"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity"
+    ]
+  },
+  "Tyrande": {
+    "role": "Healer",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": []
+  },
+  "Uther": {
+    "role": "Healer",
+    "stronger": [
+      "Infernal Shrines"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Blackheart's Bay",
+      "Cursed Hollow",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Braxis Holdout",
+      "Warhead Junction"
+    ]
+  },
+  "Whitemane": {
+    "role": "Healer",
+    "stronger": [
+      "Infernal Shrines",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Battlefield of Eternity",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Blackheart's Bay",
+      "Braxis Holdout",
+      "Dragon Shire",
+      "Hanamura Temple",
+      "Sky Temple"
+    ]
+  },
+  "Abathur": {
+    "role": "Support",
+    "stronger": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Towers of Doom"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple",
+      "Tomb of the Spider Queen",
+      "Volskaya Foundry"
+    ]
+  },
+  "Medivh": {
+    "role": "Support",
+    "stronger": [
+      "Cursed Hollow",
+      "Sky Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Garden of Terror",
+      "Hanamura Temple",
+      "Infernal Shrines",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry",
+      "Warhead Junction"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout"
+    ]
+  },
+  "The Lost Vikings": {
+    "role": "Support",
+    "stronger": [
+      "Alterac Pass",
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Sky Temple",
+      "Towers of Doom",
+      "Warhead Junction",
+      "Volskaya Foundry"
+    ],
+    "average": [
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Infernal Shrines"
+    ],
+    "weaker": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Tomb of the Spider Queen",
+      "Hanamura Temple"
+    ]
+  },
+  "Zarya": {
+    "role": "Support",
+    "stronger": [
+      "Battlefield of Eternity",
+      "Braxis Holdout",
+      "Hanamura Temple"
+    ],
+    "average": [
+      "Alterac Pass",
+      "Blackheart's Bay",
+      "Dragon Shire",
+      "Infernal Shrines",
+      "Sky Temple",
+      "Tomb of the Spider Queen",
+      "Towers of Doom",
+      "Volskaya Foundry"
+    ],
+    "weaker": [
+      "Cursed Hollow",
+      "Garden of Terror",
+      "Warhead Junction"
+    ]
+  }
+}
